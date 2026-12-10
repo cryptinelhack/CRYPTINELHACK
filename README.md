@@ -1,27 +1,27 @@
-# 📑 Répertoire Exhaustif des Fonctionnalités — Cryptinelhack
+# 📑 Répertoire Exhaustif des Fonctionnalités — Cryptinel Studio (`v0.5.4`)
 
-Ce document recense **l'intégralité des fonctionnalités et technologies** implémentées dans l'application logicielle **Cryptinelhack** (Noyau Rust Tauri v2 + Interface React / TypeScript / Tailwind CSS).
+Ce document recense **l'intégralité des fonctionnalités et technologies** implémentées dans l'application logicielle **Cryptinel Studio** *(anciennement Cryptinelhack)* (Noyau Rust Tauri v2 + Interface React / TypeScript / Tailwind CSS).
 
 ---
 
 ## 🗂️ Sommaire
 
-1. [Poste & Système (Monitoring, Mini Hub, Port Killer, Lanceur & Window Snap)](#1-poste--système-monitoring-mini-hub-port-killer-lanceur--window-snap)
-2. [Outils Furtifs, IA & Fenêtres (PopClip IA, Frappe Furtive & Fenêtres Fantômes)](#2-outils-furtifs-ia--fenêtres-popclip-ia-frappe-furtive--fenêtres-fantômes)
-3. [Organisation, Fichiers & Studio PDF Pro — 46 Outils (Drop Cube, Explorateur & Studio PDF)](#3-organisation-fichiers--studio-pdf-pro--46-outils-drop-cube-explorateur--studio-pdf)
-4. [Automatisation Visuelle (Studio Graphique, Flux, Déclencheurs, Logs & 75 Templates)](#4-automatisation-visuelle-studio-graphique-flux-déclencheurs-logs--75-templates)
+1. [Poste & Système (Monitoring, Mini Hub, Multi-Écrans DDC/CI, Caféine, Nettoyeur Pro, Port Killer, Lanceur & Window Snap)](#1-poste--système-monitoring-mini-hub-multi-écrans-ddcci-caféine-nettoyeur-pro-port-killer-lanceur--window-snap)
+2. [Outils Furtifs, IA, Curseur & Fenêtres (PopClip IA, Notes Rapides, Frappe Furtive, Fenêtres Fantômes & Cursor Studio)](#2-outils-furtifs-ia-curseur--fenêtres-popclip-ia-notes-rapides-frappe-furtive-fenêtres-fantômes--cursor-studio)
+3. [Organisation, Fichiers, Studio PDF Pro (46 Outils) & Studio Média Hors-Ligne (Drop Cube, Notes, Explorateur, Studio PDF & Studio Média)](#3-organisation-fichiers-studio-pdf-pro-46-outils--studio-média-hors-ligne-drop-cube-notes-explorateur-studio-pdf--studio-média)
+4. [Automatisation Visuelle (Studio Graphique, Flux, Déclencheurs, Logs & 200 Templates)](#4-automatisation-visuelle-studio-graphique-flux-déclencheurs-logs--200-templates)
 5. [Contrôle Mobile, Gaming HUD, Stream Deck, Manette Xbox & Compagnon Android v2.7](#5-contrôle-mobile-gaming-hud-stream-deck-manette-xbox--compagnon-android-v27)
 6. [Audio & Multimédia PC ↔ Mobile (Mixeur WASAPI, Audio PC → Phone, Micro Sans Fil & Soundboard)](#6-audio--multimédia-pc--mobile-mixeur-wasapi-audio-pc--phone-micro-sans-fil--soundboard)
-7. [Réseau, P2P & Sécurité Avancée (Mesh LAN Multi-PC, Scanner Wi-Fi & Pare-feu Apps)](#7-réseau-p2p--sécurité-avancée-mesh-lan-multi-pc-scanner-wi-fi--pare-feu-apps)
-8. [Suite Pro, Sécurité & Administration (Workspaces, Macros, Coffres AES-256, Sentinelle, Déverrouillage PC Win+L, IA, Git Local & Raccourcis)](#8-suite-pro-sécurité--administration-workspaces-macros-coffres-aes-256-sentinelle-déverrouillage-pc-winl-ia-git-local--raccourcis)
+7. [Réseau, P2P & Sécurité Avancée (Connexion Multi-PC & Appels WebRTC, Trafic par App, 2FA TOTP, Deep Work, Scanner Wi-Fi & Pare-feu Apps)](#7-réseau-p2p--sécurité-avancée-connexion-multi-pc--appels-webrtc-trafic-par-app-2fa-totp-deep-work-scanner-wi-fi--pare-feu-apps)
+8. [Suite Pro, DevTools, Client SQL & Administration (Raccourcis Texte & Formulaires, Boîte Dev/Bases/Morse & API, Client SQL Live, Hosts/Env, Workspaces, Macros, Coffres AES-256, Sentinelle, Win+L, IA, Git Local & Raccourcis)](#8-suite-pro-devtools-client-sql--administration-raccourcis-texte--formulaires-boîte-devbasesmorse--api-client-sql-live-hostsenv-workspaces-macros-coffres-aes-256-sentinelle-winl-ia-git-local--raccourcis)
 9. [Spotlight, Onglet Réglages Dédié & Actions IA (Raycast-like)](#9-spotlight-onglet-réglages-dédié--actions-ia-raycast-like)
-10. [Catalogue Complet des 40+ Actions Modulaires Disponibles](#10-catalogue-complet-des-40-actions-modulaires-disponibles)
-11. [Catalogue Complet des 18 Déclencheurs Natifs (Triggers)](#11-catalogue-complet-des-18-déclencheurs-natifs-triggers)
-12. [Sécurité, Verrouillage, Licences & Mises à Jour Silencieuses](#12-sécurité-verrouillage-licences--mises-à-jour-silencieuses)
+10. [Catalogue Complet des 60+ Actions Modulaires Disponibles](#10-catalogue-complet-des-60-actions-modulaires-disponibles)
+11. [Catalogue Complet des 24 Déclencheurs Natifs (Triggers)](#11-catalogue-complet-des-24-déclencheurs-natifs-triggers)
+12. [Design Pro, Sécurité, Verrouillage, Licences & Mises à Jour Silencieuses](#12-design-pro-sécurité-verrouillage-licences--mises-à-jour-silencieuses)
 
 ---
 
-## 1. Poste & Système (Monitoring, Mini Hub, Port Killer, Lanceur & Window Snap)
+## 1. Poste & Système (Monitoring, Mini Hub, Multi-Écrans DDC/CI, Caféine, Nettoyeur Pro, Port Killer, Lanceur & Window Snap)
 
 ### 📊 Monitoring Système Pro (`dashboard`)
 - **Télémétrie en temps réel noyau Rust** via `sysinfo`, Windows PDH et NVIDIA NVML.
@@ -48,8 +48,8 @@ Ce document recense **l'intégralité des fonctionnalités et technologies** imp
   - Création, sauvegarde et suppression de profils d'agencement.
 - **Notch Mac Autonome (sans Drop Cube)** :
   - Forme dédiée `Notch Mac` (profil natif 1 clic + bouton `+ Ajouter un Notch Mac`) ancrée au bord supérieur centré (`y = 0`), totalement indépendante de Drop Cube.
-  - Affichage compact personnalisable en mode replié (*Horloge*, *Date*, *CPU / RAM*, *Musique Live*, *Météo*, *Batterie*, *1er module* ou *Texte personnalisé*).
-  - Largeur (`120–480 px`) et hauteur (`14–52 px`) réglables + présets (*Fin*, *MacBook*, *Large*), ouverture automatique au survol ou au clic pour déployer tous les modules Mini Hub, repli automatique à la sortie du curseur et bouton d'épinglage (`Pin`).
+  - Affichage compact personnalisable en mode replié (*Horloge*, *Date*, *CPU / RAM*, *Musique Live*, *Météo*, *Batterie*, *Focus / Caféine*, *1er module* ou *Texte personnalisé*).
+  - Largeur (`120–480 px`) et hauteur (`14–52 px`) réglables + présets (*Fin*, *MacBook*, *Large*), ouverture automatique au survol ou au clic pour déployer tous les modules Mini Hub, repli automatique à la sortie du curseur, suivi en direct des sessions **Deep Work** & **Mode Caféine**, et bouton d'épinglage (`Pin`).
 - **Widgets et Modules intégrés en direct** :
   - **Jauges Télémétrie** : CPU, RAM, GPU.
   - **Ping Réseau en direct** (`get_hud_ping`) vers les serveurs DNS rapides.
@@ -60,6 +60,16 @@ Ce document recense **l'intégralité des fonctionnalités et technologies** imp
   - **Batterie des Périphériques Bluetooth** connectés (casques, manettes, souris) (`get_hud_bt_batteries`).
   - **Minuteur & Chronomètre de bureau** (`start_timer`, `list_active_timers`, `cancel_timer`).
   - **Lanceur d'actions rapides** : Déclenchement de flux ou d'apps en un clic depuis le HUD.
+
+### 🖥️ Contrôle Matériel Multi-Écrans, Mode Caféine & Nettoyeur Pro (`hardware_power`)
+- **Multi-Écrans DDC/CI Natif (style Monitorian)** :
+  - Détection rapide de tous les écrans connectés (interne & externes HDMI/DisplayPort) et interrogation DDC/CI à la demande sans ralentir le PC.
+  - Réglage indépendant de la **luminosité** et du **contraste matériels** de chaque moniteur, bascule instantanée de la **fréquence de rafraîchissement (`60 / 120 / 144 / 240 Hz`)**, et **filtre lumière bleue** planifié (température de couleur Kelvin).
+- **Mode Caféine — Anti-Veille Intelligent (style Awake)** :
+  - Empêche la mise en veille de l'écran et du PC (`SetThreadExecutionState`) pendant une durée choisie (X minutes), en continu, ou **automatiquement tant qu'une application cible ou un téléchargement tourne**, avec suivi live dans le **Notch Mac**.
+- **Optimiseur & Nettoyeur Pro (style Autoruns + BleachBit)** :
+  - Gestion visuelle des programmes au démarrage Windows et des services système (activation/désactivation rapide).
+  - Analyse à la demande et nettoyage ciblé des caches lourds (**Windows TEMP**, **navigateurs**, **`node_modules`**, **`target` Rust**, **Docker**) avec estimation précise de l'espace récupérable.
 
 ### 🔌 Port Killer — Moniteur de Ports Locaux (`ports`)
 - **Inspection en temps réel des ports TCP/UDP ouverts** (`list_local_ports`) : ports dev (3000, 5173, 8080…), bases de données, serveurs locaux.
@@ -76,9 +86,9 @@ Ce document recense **l'intégralité des fonctionnalités et technologies** imp
 
 ---
 
-## 2. Outils Furtifs, IA & Fenêtres (PopClip IA, Frappe Furtive & Fenêtres Fantômes)
+## 2. Outils Furtifs, IA, Curseur & Fenêtres (PopClip IA, Notes Rapides, Frappe Furtive, Fenêtres Fantômes & Cursor Studio)
 
-### ✂️ PopClip Windows, Actions IA & Outils Furtifs (`popclip`, `ai_actions`)
+### ✂️ PopClip Windows, Notes Rapides, 2FA & Actions IA (`popclip`, `ai_actions`)
 - **Pilule d'actions contextuelles** apparaissant immédiatement à la sélection de texte à la souris.
 - **Actions IA en 1 Clic (`run_ai_text_action`)** :
   - **Corriger l'orthographe**, **Résumer**, **Reformuler (Pro)** et **Expliquer ce code** sur n'importe quel texte sélectionné dans Windows.
@@ -95,6 +105,14 @@ Ce document recense **l'intégralité des fonctionnalités et technologies** imp
 - **Recherches Rapides en 1 clic** : Google, DuckDuckGo, YouTube, GitHub, StackOverflow, Dictionnaire/Définitions.
 - **Formattage Markdown** : Gras `**`, Italique `*`, Barré `~~`, Bloc de code ```` ``` ````, Lien `[texte](url)`.
 - **Détection Automatique de Contenu** : URLs, Adresses emails, Chemins de fichiers, Couleurs Hex, Nombres.
+- **Notes Rapides sans Perte de Focus (`Espace + Haut` par défaut, personnalisable dans Raccourcis Globaux)** :
+  - Ouverture instantanée **partout sous Windows** (même en dehors d'une zone de texte) dans le **coin inférieur droit** de l'écran actif, avec `WS_EX_NOACTIVATE` permanent (**zéro perte de focus** de la fenêtre courante).
+  - Interface sombre monochrome épurée (sans jaune ni dégradé), bascule **Vue complète / Téléprompteur**, onglets rapides de notes et fermeture instantanée par `Espace + Haut` ou `Échap`.
+  - **Déplacement libre sans perte de focus** par simple glisser-déposer de l'en-tête (`start_popclip_drag_no_activate`).
+  - **Opacité réglable jusqu'à `10 %`** (curseur en direct `10 % → 100 %` + bouton paliers rapides `95 % → 60 % → 30 % → 10 %`) appliquée à toute la fenêtre.
+  - **Sélection native de texte à l'intérieur sans perte de focus** : sélectionnez un extrait à la souris pour déclencher automatiquement *Copier sélection* (copie silencieuse Rust), *Injecter sélection* (frappe furtive dans la fenêtre active) ou copie immédiate par **clic droit**.
+- **Codes 2FA (TOTP · Coffre AES-256) intégrés dans PopClip** :
+  - Affichage en direct des codes 6 chiffres avec compte à rebours 30 s, copie ou injection par frappe clavier en 1 clic.
 - **Ordre d'Affichage Personnalisable par Glisser-Déposer (`action_order`)** :
   - Réorganisation visuelle par glisser-déposer (Pointer Events natifs) ou flèches rapides de tous les boutons actifs dans la bulle flottante PopClip, avec synchronisation temps réel (`popclip:config-updated`) et bouton de réinitialisation.
 - **Fenêtre Gemini Furtive intégrée (`gemini_stealth`)** : panneau flottant discret dédié à l'assistance rapide.
@@ -108,24 +126,45 @@ Ce document recense **l'intégralité des fonctionnalités et technologies** imp
   - Bascule individuelle par fenêtre entre **Saisie Fantôme** et **Lecture seule** (`set_ghost_window_interactive`).
 - **Effet Verre Dépoli Liquide (DWM Backdrop Blur / Acrylic)** : Flou translucide d'arrière-plan natif Windows sans masquer totalement le contenu situé derrière.
 - **Épinglage au Premier Plan (Always-on-Top)** dynamique.
-- **Raccourci Clavier Global (`Alt + F` par défaut, personnalisable)** : Bascule instantanée de la fenêtre active en mode fantôme.
+- **Raccourci Clavier Global Bidirectionnel (`Alt + F` par défaut, personnalisable)** : Appuyez sur `Alt + F` pour passer la fenêtre active en mode fantôme, puis appuyez de nouveau sur `Alt + F` pour retirer proprement le mode fantôme (détection automatique de la fenêtre fantôme active, survolée ou en saisie, avec anti-rebond 250 ms). Libération asynchrone non bloquante (`spawn_blocking`) garantissant zéro gel d'interface.
+- **Variation d'Opacité en Direct (`Alt + +` / `Alt + -`)** : Après avoir passé une fenêtre en Mode Fantôme, appuyez sur `Alt + +` ou `Alt + -` (clavier principal AZERTY/QWERTY ou pavé numérique, pas réglable `±2 % / ±5 % / ±10 %`) pour augmenter ou diminuer son opacité en temps réel (`5 % → 100 %`) sans perdre le focus (`adjust_ghost_opacity`).
+- **Raccourcis Clavier d'Applications avec Sélecteur Visuel à Logos Natifs (`app_shortcuts`, `trigger_ghost_app_shortcut`)** :
+  - **Grille visuelle recherchable des applications installées et ouvertes avec leurs vrais logos Windows natifs** (filtres *Toutes* / *Ouvertes*) : cliquez simplement sur le logo d'une application sans jamais taper de `.exe` ni de chemin manuel (options avancées repliables pour les arguments/URL).
+  - Affichage des vrais logos d'applications sur tous les raccourcis enregistrés et sur les cartes de fenêtres ouvertes/fantômes.
+  - Associez n'importe quelle touche globale (ex. `Alt+1`, `Alt+G`, `Space+Down`) pour ouvrir, afficher ou masquer l'application en Fenêtre Fantôme par-dessus votre écran actif avec **0 perte de focus**, synchronisé avec le *Centre des Raccourcis Globaux*.
 - **Gestionnaire et Liste des Fenêtres Ouvertes** : Filtrage, recherche, réglage individuel en direct.
 - **Persistance par Application** : Enregistrement automatique de la configuration visuelle (opacité 5–100 % + flou) pour qu'elle s'applique automatiquement à chaque réouverture du logiciel.
 
+### 🖱️ Cursor Studio & Pointeur Fantôme (`cursor_studio`)
+- **Double Moteur Natif (Overlay 60 FPS + Vrais Packs `.cur` Windows)** :
+  - **3 Modes activables** : **Hybride** (pack `.cur` système Windows + couche overlay d'effets), **Overlay Animé 60 FPS** (fenêtre transparente aux clics `UpdateLayeredWindow` avec `WS_EX_LAYERED | WS_EX_TRANSPARENT | WS_EX_NOACTIVATE` sans jamais voler le focus) et **Pack Windows `.cur` Natif** (`LoadImageW` + `SetSystemCursor` pour Flèche, Main et Texte I-Beam).
+  - **Exportation des packs `.cur`** en 1 clic vers `cursor_packs` (`arrow.cur`, `hand.cur`, `ibeam.cur` générés en PNG-in-CUR avec hotspot exact).
+- **Galerie de 6 Curseurs Vectoriels Cryptinel & Mode Vidéo / Tuto** :
+  - **`Prisme Custom` (`custom_prism`)** (silhouette delta biseautée à double facette type Custom Cursor), `Flèche Obsidian Rouge`, `Visée Cyber Bleu`, `Anneau Halo Vidéo / Tuto`, `Pointeur Laser` et `Anneau Minimaliste` + bouton **Preset Vidéo / Tuto**.
+  - **Réglages complets en direct** : thème de base **Blanc / Noir / Couleur (Auto)**, palettes d'accentuation (dont Blanc `#ffffff` et Noir `#09090b`), **Taille réelle (`24–128 px`)** appliquée aux `.cur` et à l'overlay, **Degré d'inclinaison / rotation (`-180°` à `+180°`)** avec centrage automatique du hotspot, et **Opacité (`20–100 %`)**.
+- **Effets & Animations Indépendants** :
+  - Activation/désactivation individuelle : **Pointeur Vectoriel Overlay**, **Ondes de Clic Animées** (Gauche Rouge / Droit Bleu / Milieu Ambre avec nettoyage final anti-gel), **Halo Lumineux**, **Traînée Comète**, **Pack `.cur` Réel** et **Masquer le curseur Windows** (sécurisé uniquement en mode Overlay avec pointeur actif).
+  - **Interrupteur global des animations (`animations_enabled`)** + bouton *Couper toutes les anims* pour obtenir un curseur 100 % fixe sans onde ni traînée, et **Banc d'essai interactif** intégré.
+- **Mode Pointeur Fantôme (Anti-Perte de Focus)** :
+  - Détection automatique de survol d'une Fenêtre Fantôme (`is_ghost_root_hwnd`) avec **cerclage bleu électrique** et **relais direct de la molette souris** (`WM_MOUSEWHEEL` via `PostMessageW`) sans jamais activer la fenêtre survolée.
+- **Sécurité & Restauration Instantanée Garanties** :
+  - **Raccourci d'urgence global permanent (`Ctrl + Alt + Échap`)** + bouton UI **Restaurer curseur Windows** exécutant `SystemParametersInfoW(SPI_SETCURSORS)`.
+  - Restauration automatique du curseur système et réinitialisation de l'état/masquage à chaque démarrage et sur toute fermeture complète ou brutale (`Quitter complètement`, `RunEvent::Exit`, `SetConsoleCtrlHandler`, `atexit`, `panic`, `WM_ENDSESSION`).
+
 ---
 
-## 3. Organisation, Fichiers & Studio PDF Pro — 46 Outils (Drop Cube, Explorateur & Studio PDF)
+## 3. Organisation, Fichiers, Studio PDF Pro (46 Outils) & Studio Média Hors-Ligne (Drop Cube, Notes, Explorateur, Studio PDF & Studio Média)
 
-### 🧊 Drop Cube & Partage Invité Local (`dropcube`)
-- **Zone de dépôt flottante (Drop Tray style Dropover)** pour regrouper temporairement des fichiers provenant de sources variées.
-- **Activation par Secousse (Mouse Shake Activation)** : Secouer la souris tout en glissant un fichier fait apparaître le Drop Cube sous le curseur (`set_dropzone_shake_enabled`).
-- **Étagères Multiples (Shelves)** : Organisation en plusieurs plateaux distincts (ex: *Photos*, *Documents clients*, *Projet X*).
-- **Ancrage 4 Bords** : Rétractation automatique sur les bords de l'écran.
-- **Partage Invité Local (Guest Share sans ZIP)** :
-  - Serveur web local intégré créant un lien LAN et un **QR Code**.
-  - Permet à un smartphone ou un autre ordinateur sur le même réseau de télécharger les fichiers en 1 scan sans connexion Internet ni passerelle Cloud.
+### 🧊 Drop Cube, Notes & Partage Invité Local (`dropcube`)
+- **Zone de dépôt flottante (Drop Tray style Dropover / Notch Mac)** avec interface épurée Obsidienne & Rouge Signature pour regrouper temporairement des fichiers provenant de sources variées.
+- **Activation Stricte par Secousse sur Glisser-Déposer de Fichiers/Dossiers (`set_dropzone_shake_enabled`)** : Détection native Win32 (`SysDragImage` actif issu de l'Explorateur Windows, du Bureau, des boîtes Ouvrir/Enregistrer `#32770` ou de gestionnaires de fichiers) avec clic gauche maintenu — ne s'active **jamais** par erreur lors d'une sélection de texte, d'un rectangle de sélection ou d'un simple mouvement de souris.
+- **Notes & Téléprompteur Discret (0 Perte de Focus)** : Création, édition, sélection et suppression de notes affichables au repos dans le Notch Mac ou dans le lecteur téléprompteur intégré sans jamais retirer le focus à l'application active.
+- **Étagères Multiples (Shelves)** : Organisation en plusieurs plateaux distincts (ex: *Photos*, *Documents clients*, *Projet X*) avec réouverture des plateaux récemment fermés.
+- **Exclusions Visuelles d'Applications** : Grille avec logos natifs Windows pour exclure des logiciels de la détection par secousse en 1 clic.
+- **Partage Invité Local (Guest Share sans ZIP & Boîte de Collecte)** :
+  - Serveur web local intégré créant un lien LAN et un **QR Code**, avec mode **Partage**, **Collecte** (boîte de dépôt) ou **Bidirectionnel**, code d'accès optionnel, expiration automatique et suivi en direct des téléchargements/dépôts.
 - **Outil de Capture d'Écran & Snipping Intégré** (`start_dropzone_snipping`, `capture_dropzone_screenshot`).
-- **Actions Instantanées par Lot** : Compression ZIP, copie des chemins complets, envoi par email, intégration au menu *Envoyer vers* de Windows.
+- **Actions Instantanées par Lot** : Compression ZIP, traitement d'images, OCR, workflows personnalisés, partage natif Windows 11 et intégration au menu *Envoyer vers* de Windows.
 
 ### 📂 Explorateur & Analyseur de Disque (`explorer`)
 - **Vue Double Panneau (Dual-Pane)** : Deux explorateurs côte à côte pour copier/déplacer rapidement par simple glisser-déposer ou raccourci.
@@ -135,6 +174,7 @@ Ce document recense **l'intégralité des fonctionnalités et technologies** imp
 - **Module de Renommage par Lot Puissant** : Remplacement de texte, Regex, ajout de préfixes/suffixes, numérotation séquentielle automatique avec prévisualisation en temps réel avant exécution.
 - **Gestion Complète des Archives `.zip`** : Compression multi-fichiers et extraction native.
 - **Calculateur de Hash SHA-256 en 1 clic** avec bouton de vérification d'intégrité.
+- **Suppression Sécurisée à Double Confirmation & Repli Définitif** : boîte de confirmation modale avant tout envoi vers la Corbeille Windows (`FOFX_RECYCLEONDELETE` dans Explorateur & Analyseur d'espace) avec proposition de **suppression définitive** confirmée si un élément volumineux est refusé par la Corbeille.
 - **Actions Contextuelles Système** : Ouvrir dans PowerShell/CMD, Ouvrir avec, Copier le chemin absolu, Épingler aux favoris, Fenêtre de Propriétés native Windows 11.
 
 ### 📄 Studio PDF Pro — Suite Complète de 46 Outils Natifs 100 % Locaux (`pdf_studio`)
@@ -165,12 +205,20 @@ Ce document recense **l'intégralité des fonctionnalités et technologies** imp
   - **OCR hors-ligne Windows** (PDF consultable), **Résumer / Q&R avec l'IA**, **Traduire un PDF** (PDF, DOCX, MD), **Extraire des données & images** (+ JSON structuré IA), **Tableaux PDF → CSV / JSON / XLSX / MD**.
   - **Traitement par lot multi-PDF**, **Flux multi-étapes & Dossiers surveillés (Watch-Folder)**, et **Profils prédéfinis 1-clic + moteur en ligne de commande headless (`--pdf-cli`)** avec générateur de scripts PowerShell.
 
+### 🎬 Studio Média Hors-Ligne — Vidéo, Audio & Images par Lot (`media_studio`)
+- **Traitement Vidéo Natif (FFmpeg local)** :
+  - **Compression MP4 / H.264** optimisée (présets de qualité / taille cible), extraction **Vidéo → MP3**, et conversion **Vidéo → GIF animé** fluide.
+  - Détection automatique de FFmpeg sur le PC + **installation guidée 1-clic via `winget`** (`install_ffmpeg_winget`).
+- **Conversion & Nettoyage d'Images en Lot 100 % Natif Rust** :
+  - Conversion multi-fichiers entre **HEIC, WebP, PNG, JPG, BMP, GIF et ICO** avec contrôle qualité, redimensionnement et **suppression automatique des métadonnées EXIF** privées (GPS, appareil).
+- **Intégration Directe Drop Cube** : import instantané des fichiers déposés dans les plateaux Drop Cube vers la file de traitement média.
+
 ---
 
-## 4. Automatisation Visuelle (Studio Graphique, Flux, Déclencheurs, Logs & 75 Templates)
+## 4. Automatisation Visuelle (Studio Graphique, Flux, Déclencheurs, Logs & 200 Templates)
 
 ### 🎨 Studio Graphique par Nœuds (`canvas` / React Flow)
-- **Éditeur de flux visuel** basé sur React Flow avec glisser-déposer de nœuds.
+- **Éditeur de flux visuel** basé sur React Flow avec glisser-déposer de nœuds et **palette de recherche insensible aux accents** couvrant l'ensemble des modules Cryptinel Studio (dont les **46 outils du Studio PDF**, la Boîte Dev & API, le Multi-Écrans DDC/CI, Caféine, Nettoyeur Pro, Trafic Réseau, 2FA TOTP et Deep Work).
 - **Types de Nœuds** : Nœuds Déclencheurs (Trigger), Nœuds d'Actions, Nœuds de Conditions Si/Sinon (`condition_branch`).
 - **Routage Conditionnel Avancé** : Sorties conditionnelles multiples (`true` / `false` / `else`) pour créer des arbres logiques complexes.
 - **Passage Dynamique de Variables** : Injection des sorties d'un nœud dans les paramètres des nœuds suivants.
@@ -183,10 +231,13 @@ Ce document recense **l'intégralité des fonctionnalités et technologies** imp
 - **Journal d'Exécution complet (`history`)** : historique chronologique détaillé avec statuts, durées et résultats par étape (`get_history`).
 - **Barre Latérale de Logs en Direct** (`ExecutionLogsSidebar`) : suivi temps réel des exécutions, filtres et sortie détaillée sans quitter l'écran courant.
 
-### ⚡ 75 Templates Prêts à l'Emploi (`templates`)
-- **30 Templates Git & DevOps** : Commits automatiques réguliers, synchronisation push/pull multi-dépôts, sauvegardes de bases de données, nettoyage de conteneurs Docker, alertes de build.
-- **25 Templates Cybersécurité & Pro** : Chiffrement périodique de répertoires confidentiels, broyage sécurisé de fichiers temporaires, mode panique d'urgence, audit SSL de noms de domaine, scanner d'hôtes LAN.
-- **20 Templates Quotidien, Médias & Gaming** : Organisation automatique des Téléchargements, conversion de fichiers via FFmpeg, contrôle de scènes OBS Studio, optimisation du PC au lancement d'un jeu, annonceur vocal text-to-speech.
+### ⚡ 200 Templates Prêts à l'Emploi (`templates`)
+- **32 Templates Studio PDF Pro** : Watch-Folder OCR + Compression + PDF/A-2b, Assainisseur Sanitize, Censure RGPD + AES-256, Signature `.PFX` + Vérification, Office → PDF + Filigrane, Scan WIA → OCR → Résumé IA, Extracteur Tableaux Excel/CSV, Traduction IA PDF (FR/EN), Prépresse Livret & Planches 4-up / 9-up, Factur-X PDF/A-3b, Formulaires AcroForm + Flatten/Raster, Diff 2 Contrats IA, Redressement scans (Pivoter/Rogner/OCR), Déverrouillage, Lot Batch et Pare-feu PDF JS Si/Sinon.
+- **24 Templates DevTools, Client API & Hosts/Env** : UUID v4, Décodeur JWT auto presse-papiers, JSON Pretty/Minify, SHA-256/SHA-512/HMAC, Base64/URL/Hex, Extraction Regex (e-mails, URLs, IPv4), QR Code SVG, Déploiement CI/CD Collection API, Webhook auto sur commit Git, Sonde JSON périodique, Profils Hosts Dev/Prod/AdBlock et Audit/Ajout PATH/Env.
+- **24 Templates Multi-Écrans DDC/CI, Mode Caféine & Nettoyeur Pro** : Lumière bleue 21h / 23h30 / réveil 08h, Mode Lecture 4200 K, Calibration Photo 6500 K, Double-écran 144/60 Hz, Auto-calibration au branchement, Mode nomade & Batterie critique < 20 %, Esport 240 Hz, Cinéma nocturne, Conférence Caféine infini, Caféine Auto/2h/Fin, Nettoyage hebdo caches sûrs, Caches navigateurs, `%TEMP%`, Purge Dev (`node_modules`/`target`), Secours disque plein + Docker Prune et Cure démarrage Windows.
+- **23 Templates Trafic Réseau, 2FA TOTP & Deep Work** : Pomodoro 25 min, Révision 45 min, Routine matinale 50 min, Sprint 90 min, Mode Examen 2h, Pause/Reprise & Statut vocal Deep Work, Récompense fin Deep Work, Codes 2FA GitHub/Google/AWS/Discord/Inventaire AES-256, Sentinelle pic upload (> 2 Mo/s) & Chrome (> 5 Mo/s), Caféine auto gros téléchargement (> 1 Mo/s), Blocage/Quarantaine/Déblocage Pare-feu et Audit réseau quotidien.
+- **22 Templates IA, Sentinelle, Coffre Fichiers, Fantôme, Audio & Extras** : Riposte Intrusion Sentinelle + Discord, Départ/Retour bureau & Inactivité 10 min, Boîte noire auto-chiffrement Coffre AES-256, Chaîne OCR→Sanitize→Coffre AES-256, IA Corriger/Résumer/Reformuler Pro/Expliquer Code/Traduire FR↔EN/Composer E-mail, Overlays Fenêtre Fantôme Étude & Bloc-Notes, Mixeur Audio Gaming & Réunion, Soundboard Discord & Stop urgence, Moniteur/Check Wi-Fi et Briefing audio PDF IA.
+- **75 Templates Historiques (Git, DevOps, Web/API, Cybersécurité, Médias & Gaming)** : 30 Templates Git & Push, 25 Templates Pro (Web/API/Alertes, Docs/Images, Windows Pro/Cloud) et 20 Templates Core (Cybersécurité, Gaming, Streaming, Domotique).
 
 ---
 
@@ -256,13 +307,30 @@ Ce document recense **l'intégralité des fonctionnalités et technologies** imp
 
 ---
 
-## 7. Réseau, P2P & Sécurité Avancée (`lan_mesh`, `wifi`, `firewall`)
+## 7. Réseau, P2P & Sécurité Avancée (Connexion Multi-PC & Appels WebRTC, Trafic par App, 2FA TOTP, Deep Work, Scanner Wi-Fi & Pare-feu Apps) (`lan_mesh`, `security_net_focus`, `wifi`, `firewall`)
 
-### 🌐 Mesh LAN Multi-PC & Connexion P2P Globale (`lan_mesh`)
-- **Découverte Automatique sur le Réseau Local** (UDP) + connexion manuelle par **IP directe** (`connect_p2p_by_ip`) ou par **Code Global P2P** (`connect_p2p_by_code`, `regenerate_p2p_global_code`).
+### 📡 Moniteur de Trafic Réseau par App, 2FA (TOTP) & Mode Deep Work (`security_net_focus`)
+- **Moniteur de Trafic Réseau par Logiciel (style GlassWire)** :
+  - Visualisation en direct des débits par application (**`Ko/s ↑↓`**), connexions TCP/UDP actives et adresses IP/domaines distants.
+  - Bouton **Bloquer dans le Pare-feu Windows en 1 clic** directement depuis la ligne d'un processus suspect.
+- **Authentificateur 2FA (TOTP) dans le Coffre AES-256 (style Authy / Bitwarden)** :
+  - Stockage chiffré AES-256-GCM des clés secrètes TOTP avec génération en temps réel de codes **6 chiffres + compte à rebours 30 s** (`sec_list_totp_live`).
+  - Accessible en 1 clic depuis l'onglet dédié, le **Coffre AES-256**, **Spotlight** et la bulle **PopClip** (copie ou saisie furtive).
+- **Mode Deep Work / Bloqueur de Distractions** :
+  - Sessions Pomodoro minutées couplées au blocage temporaire de sites web (via `hosts`) et d'applications distrayantes (YouTube, réseaux sociaux, jeux) avec restauration automatique en fin de session et **suivi temps réel dans le Notch Mac**.
+
+### 🌐 Connexion Multi-PC (Local & Distant) — Chat, Appels Audio/Vidéo & Relais Cloud (`lan_mesh`)
+- **Connexion Multi-PC Simultanée** : Connectez et discutez avec **plusieurs PC en même temps** (changement instantané d'interlocuteur sans jamais avoir à vous déconnecter d'un PC pour parler à un autre).
+- **Découverte Automatique sur le Réseau Local** (UDP) + connexion manuelle par **IP directe** (`connect_p2p_by_ip`) ou par **Code Global P2P à 9 chiffres** (`connect_p2p_by_code`, `regenerate_p2p_global_code`).
+- **Appels Audio & Vidéo WebRTC P2P (Fenêtre d'Appel Flottante façon WhatsApp)** :
+  - Sonnerie synthétisée entrante avec fenêtre dédiée (*Décrocher Audio / Vidéo* ou *Refuser*), accessible même depuis un autre onglet de l'application.
+  - Fenêtre d'appel active complète : minuteur de durée en direct, VU-mètres temps réel (votre micro & voix reçue), contrôles **Micro Muet**, **Couper le son**, **Couper la caméra**, **Réduire en barre flottante** pour continuer à chatter pendant l'appel, et bouton **Raccrocher**.
+  - **Relais Audio Secours Automatique** : si l'UDP est bloqué par un pare-feu ou réseau strict, la voix bascule automatiquement en relais sécurisé sans couper l'appel, avec support optionnel d'un serveur **TURN** personnalisé.
+- **Messages Vocaux style WhatsApp & Consentement Micro Natif** : Enregistrement et envoi direct de notes vocales avec lecteur audio intégré, sans invite navigateur localhost parasite.
+- **Transfert Multi-Fichiers, Dossiers Complets & Accusés de Réception** : Envoi de lots de fichiers et de dossiers entiers, chat persistant avec **accusés de réception (envoyé / remis / lu)** (`send_p2p_chat_message`, `send_p2p_chat_file`, `delete_p2p_chat_message`).
+- **Relais Cloud Firebase Automatique (zéro ouverture de port)** : priorité au LAN direct lorsqu'accessible (avec détection même box/NAT Loopback), puis **bascule transparente sur Relais Cloud** dès que deux PC sont séparés par des box, réseaux 4G/5G, CGNAT ou pare-feu — supportant demandes de connexion, chat, appels, presse-papiers, contrôle souris/clavier, transfert de fichiers et streaming d'écran.
 - **Permissions Granulaires par Pair** : contrôle indépendant pour le Presse-papiers partagé, le Transfert de fichiers direct (AirDrop PC↔PC), le Streaming d'écran en direct, le Contrôle Souris/Clavier à distance (désactivé par défaut, soumis à approbation explicite) et l'Exécution d'actions distantes.
-- **Chat P2P Intégré** avec envoi de messages, partage de fichiers et historique (`send_p2p_chat_message`, `send_p2p_chat_file`, `delete_p2p_chat_message`).
-- **Révocation d'Urgence** (`emergency_revoke_all_p2p`) coupant instantanément toutes les connexions P2P actives.
+- **Révocation d'Urgence** (`emergency_revoke_all_p2p`) coupant instantanément toutes les connexions Multi-PC actives.
 
 ### 📡 Scanner Wi-Fi & Détection d'Appareils (`wifi`)
 - **Diagnostic Wi-Fi complet** (`get_wifi_network_info`) : SSID, BSSID, qualité du signal (%), RSSI (dBm), canal, bande (2.4 / 5 / 6 GHz), type radio, chiffrement, débits Rx/Tx, IP locale et passerelle.
@@ -276,7 +344,44 @@ Ce document recense **l'intégralité des fonctionnalités et technologies** imp
 
 ---
 
-## 8. Suite Pro, Sécurité & Administration (Workspaces, Macros, Coffres AES-256, Sentinelle, Déverrouillage PC Win+L, IA, Git Local & Raccourcis)
+## 8. Suite Pro, DevTools, Client SQL & Administration (Raccourcis Texte & Formulaires, Boîte Dev/Bases/Morse & API, Client SQL Live, Hosts/Env, Workspaces, Macros, Coffres AES-256, Sentinelle, Win+L, IA, Git Local & Raccourcis)
+
+### ⚡ Raccourcis Texte Globaux & Variables Instantanées (`pro_suite → Raccourcis Texte`)
+- **Stockage de Valeurs & Remplacement Universel Partout sous Windows** (`snippets.rs` + hook clavier global non bloquant) :
+  - Associez n'importe quelle valeur récurrente (email, téléphone, adresse, IBAN, lien, signature, bloc de code…) à un mot-clé court comme `\email`, `\tel`, `\iban` ou `;sig`.
+  - Tapez ce mot-clé dans **n'importe quel champ texte Windows** (Chrome, Edge, formulaires web, Discord, WhatsApp, Word, VS Code, Bloc-notes…) pour le remplacer automatiquement par sa valeur enregistrée.
+- **Compatibilité Universelle Tous Claviers** :
+  - Détection dynamique de la disposition clavier active du **champ focalisé** via `GetGUIThreadInfo` + `GetKeyboardLayout` + `ToUnicodeEx` (drapeau non destructif `0x0000_0004` préservant les touches mortes `^`, `¨`, `` ` ``, `~`).
+  - Fonctionne nativement sur **AZERTY (FR/BE), QWERTY (US/UK), QWERTZ (DE/CH), BÉPO, Dvorak, Colemak, pavé numérique et dispositions internationales** ainsi que dans les apps UWP/WinUI 3 et terminaux.
+- **Contrôle Total de la Vitesse & de la Méthode d'Insertion (`TextExpanderConfig`)** :
+  - **2 modes de déclenchement** : **Instantané** (dès la dernière lettre tapée, avec gestion intelligente des préfixes imbriqués comme `\mail` / `\mailpro`) ou **Après Espace / Tab**.
+  - **5 préréglages 1 clic** (`Turbo 0 ms`, `Rapide 4 ms`, `Fluide 12 ms`, `Naturel 25 ms`, `Lent 55 ms`) + **2 curseurs précis en millisecondes** (vitesse de saisie `0–100 ms / caractère` et délai d'effacement `0–40 ms / Backspace`).
+  - **3 méthodes d'insertion** : **Auto** (frappe Unicode courte / collage long), **Frappe simulée** (Unicode `KEYEVENTF_UNICODE` caractère par caractère respectant la cadence choisie, compatible champs bloquant `Ctrl+V`) ou **Collage instantané** (`Ctrl+V` avec sauvegarde et restauration automatique du presse-papiers).
+- **Productivité & Confort Intégrés** :
+  - **Modèles rapides 1 clic** (`\email`, `\tel`, `\adresse`, `\iban`, `\linkedin`, `\sig`, `\date`), boutons de préfixes (`\`, `;`, `/`, `!`) et **variables dynamiques** (`{{date}}`, `{{heure}}`, `{{datetime}}`, `{{clipboard}}`, `{{uuid}}`).
+  - **Formulaires Dynamiques à la Volée sans Perte de Focus (`snippet_form`)** : mini-bulle `WS_EX_NOACTIVATE` alimentée directement par hook clavier (zéro vol de focus sur l'éditeur actif, déduplication stricte sans double frappe, opacité par défaut + curseur d'opacité en direct) pour remplir champs courts, multilignes ou secrets du Coffre AES-256 avant insertion.
+  - **Zone de test en direct** intégrée dans l'onglet (alors que les champs d'édition restent protégés contre l'auto-remplacement), filtres par catégorie, compteur d'utilisations en direct, masquage par icône œil pour les valeurs sensibles et ignore automatiquement les chemins Windows (`C:\...`).
+
+### 🧰 Boîte à Outils Développeur, Suite Bases/Binaire, Code Morse, Client HTTP/API & Éditeur Hosts/Env (`devtools_pro`)
+- **DevTools 100 % Hors-Ligne (style DevToys)** :
+  - Formateur / validateur / diff **JSON, YAML, XML et SQL**.
+  - **Testeur Regex en direct** (groupes, surlignage, flags), **Décodeur JWT** (header/payload/expiration), encodeur/décodeur **Base64 / URL / Hex**.
+  - **Suite Bases & Binaire Pro (`BaseSuitePanel`)** :
+    - Conversions exactes **bases 2 à 36** (entiers BigInt & fractions), **IEEE 754** détaillé (32/64 bits, sous-normaux, NaN/Inf), **Complément à 2** (8/16/32/64 bits + drapeaux CPU `CF/OF/ZF/SF/PF`), opérations bit à bit (`AND`, `OR`, `XOR`, décalages/rotations), **bases négatives (-2)**, **code Gray**, **BCD** et **virgule fixe Q-format**.
+    - **Trace ALU pas à pas** (multiplication Shift-Add, division Restoring), **Layout Mémoire de `struct` C** (alignement naturel vs `__attribute__((packed))` & endianness), **Champs de bits** (RGB565), **CRC-8 / CRC-16 / CRC-32 / RFC 1071**, **Sous-réseaux IPv4/IPv6 CIDR & VLSM**, encodages texte (**UTF-16/UTF-32/Base64/`%XX`**), comparateur **Diff côte à côte**, générateur de **code C/C++/Rust/Python/SQL** et historique local.
+  - **Code Morse International (ITU-R M.1677)** : encodage/décodage Texte ↔ Morse en direct, lecture audio synthétisée (vitesse WPM & fréquence réglables) et export audio **`.wav`**.
+  - Générateur **UUID v4**, calculateur **Hash (MD5, SHA-1, SHA-256, SHA-512)** et générateur **QR Code SVG** natif.
+  - **Convertisseur Timestamp Unix**, **Convertisseur de Couleurs** (`HEX / RGB / HSL` + calcul de ratio de **contraste WCAG AA/AAA**) et **Constructeur / Validateur Cron** avec aperçu des prochaines exécutions.
+- **Client HTTP / Webhook Intégré (style Mini Postman)** :
+  - Envoi de requêtes `GET / POST / PUT / PATCH / DELETE`, gestion des en-têtes et corps JSON, sauvegarde de **collections réutilisables** et inspection formatée des réponses, codes HTTP et latences.
+- **Éditeur `hosts` & Variables d'Environnement Windows** :
+  - Gestion visuelle propre du **`PATH`** et des variables d'environnement utilisateur/système Windows.
+  - Éditeur du fichier `C:\Windows\System32\drivers\etc\hosts` avec **profils activables en 1 clic** (*Dev local*, *Blocage pubs / distractions*, profils personnalisés).
+
+### 🗄️ Explorateur & Client SQL Live Multi-SGBD (`pro_suite → Client SQL`)
+- **Connexions Natives Multi-Moteurs (`sql_client.rs`)** : prise en charge complète de **SQLite** (`.db` / `.sqlite`, création de nouvelle base & base de démonstration 1-clic), **PostgreSQL** et **MySQL / MariaDB** avec profils enregistrés et test de connexion instantané.
+- **Navigation & Édition Directe** : liste des tables, inspection des colonnes/clés primaires (`describe_table`), pagination des données (`browse_table`), **édition de cellule, insertion et suppression de lignes en direct**.
+- **Éditeur SQL & Exports** : exécution de requêtes SQL arbitraires avec temps de réponse et nombre de lignes, puis export en 1 clic des résultats vers **CSV, JSON ou Excel**.
 
 ### 🪟 Gestionnaire de Workspaces de Fenêtres
 - **Capture en direct de l'agencement du bureau** : Mémorise les positions, tailles, écrans et états (normal/maximisé) de toutes les fenêtres ouvertes (`capture_live_desktop_workspace`).
@@ -286,10 +391,13 @@ Ce document recense **l'intégralité des fonctionnalités et technologies** imp
 - **Enregistrement en direct des actions utilisateur** : Capture les frappes clavier, raccourcis, mouvements de souris et clics avec leur timing exact (`start_macro_recording`).
 - **Relecture automatisée** : Répétition à l'identique avec contrôle de vitesse (`play_macro`).
 
-### 🔐 Coffre-Fort de Secrets Chiffré AES-256 (`secrets_vault`)
+### 🔐 Coffre-Fort de Secrets Chiffré AES-256 & Générateur de Mots de Passe (`secrets_vault`)
+- **Générateur de Mots de Passe Cryptographique CSPRNG (`window.crypto.getRandomValues`)** :
+  - **2 Modes** : **Aléatoire** (`8–64` caractères avec presets rapides, Majuscules/Minuscules/Chiffres/Symboles et exclusion des ambigus `0O1lI`) et **Phrase secrète** (`4–8` mots séparés avec chiffre optionnel) + indicateur d'entropie en bits en temps réel.
+  - **Sauvegarde directe en 1 clic** dans le Coffre AES-256-GCM (Service/Site + Identifiant/Email) pour réutiliser, révéler ou copier chaque mot de passe à tout moment.
 - **Stockage de clés API, mots de passe et identifiants** chiffré localement avec AES-256-GCM.
-- **Révélation sécurisée temporaire** et copie instantanée vers le presse-papier sans affichage en clair.
-- **Catégorisation et recherche rapide**.
+- **Révélation sécurisée temporaire**, copie rapide directe et copie de tag `{{secret.xxx}}`.
+- **Filtres (*Tous* / *Mots de passe* / *API & Autres*) et recherche rapide**.
 
 ### 🗄️ Coffre de Fichiers Chiffrés AES-256-GCM Verrouillable à la Demande (`file_vault`)
 - **Chiffrement local AES-256-GCM** de fichiers et dossiers sensibles avec ajout, extraction, ouverture sécurisée et effacement propre des fichiers temporaires au verrouillage.
@@ -313,8 +421,18 @@ Ce document recense **l'intégralité des fonctionnalités et technologies** imp
 - **Confidentialité totale** : Zéro transmission vers un serveur distant, historique stocké localement avec bouton de purge complète (`clear_activity_history`).
 
 ### ⌨️ Centre Unifié des Raccourcis Globaux (`shortcuts`)
-- **Vue centralisée** regroupant tous les raccourcis clavier globaux de Spotlight, PopClip, Fenêtre Fantôme, Drop Cube et des Déclencheurs.
-- **Édition en direct**, réinitialisation par défaut et **détection automatique des conflits** entre combinaisons de touches.
+- **Vue centralisée** regroupant tous les raccourcis clavier globaux de Spotlight, PopClip (y compris **Notes Rapides `Space+Up`**), Fenêtre Fantôme, Drop Cube et des Déclencheurs.
+- **Édition en direct** (support des accords `Espace + Touche` et combinaisons classiques), réinitialisation par défaut et **détection automatique des conflits** entre combinaisons de touches.
+
+### 🎨 Tableau Blanc Infini Vectoriel, Mind Maps 1-Clic & Schémas SQL (ERD) (`pro_suite → Tableau & SQL`)
+- **Canvas Infini Vectoriel 100 % Hors-Ligne** : dessin à main levée lissé (`P`), rectangles (`R`), cercles/ellipses (`O`), losanges (`D`), post-its 6 couleurs (`S`), texte (`T`), gomme (`E`), zoom molette, déplacement `Espace + Glisser`, grille & aimantation `20 px`, historique Annuler/Rétablir 60 niveaux et multi-sélection.
+- **Flèches Aimantées Intelligentes (`A`)** : accrochage magnétique sur les 4 ports de chaque forme/post-it/nœud avec suivi automatique en temps réel, courbes de Bézier ou droites, pointes simples/doubles et étiquettes éditables.
+- **Cartes Mentales (Mind Maps) en 1 Clic** : génération instantanée d'une arborescence équilibrée, boutons `+` rapides sur chaque nœud, raccourcis `Tab` (enfant) / `Entrée` (frère) et réorganisation automatique.
+- **Concepteur Complet de Schémas de Bases de Données SQL (ERD)** :
+  - Tables SQL visuelles (`B`) avec colonnes, types SQL pré-remplis/libres, contraintes **PK**, **FK**, **NN**, **UQ**, **AI**, **IDX**, **`DEFAULT`**, **`CHECK`**, commentaires et **index composites**.
+  - Relations **Foreign Key colonne-à-colonne (`L`)** en notation **Crow's Foot** (`1:1`, `1:N`, `N:1`, `N:M`), actions **`ON DELETE`** / **`ON UPDATE`** et génération en 1 clic de **table de jonction** pour les relations `N:M`.
+  - **Studio SQL DDL Multi-SGBD & Import SQL → Canvas** : génération exécutable pour **PostgreSQL**, **MySQL / MariaDB**, **Oracle**, **SQLite** et **SQL Server (T-SQL)** avec tri topologique, validateur de schéma en direct, import de scripts `.sql` vers ERD visuel et modèles 1 clic (*E-Commerce*, *SaaS Multi-Tenant*, *Blog / CMS N:M*).
+- **Multi-Tableaux & Exports Instantanés** : sauvegarde locale automatique de plusieurs tableaux (`whiteboards.json`), import/export **JSON**, export natif **`.sql`**, **SVG** vectoriel et **PNG Haute Définition (2×)** avec option fond transparent.
 
 ### 🌿 Tracker Git Local, Automatisation & Sandbox Git (`git_tracker`)
 - **Scan et suivi multi-dépôts Git locaux** (`scan_local_git_repos`, `get_local_git_stats`) : branche courante, commits, fichiers modifiés/non suivis, avance/retard sur remote.
@@ -332,7 +450,7 @@ Ce document recense **l'intégralité des fonctionnalités et technologies** imp
   - **Mode Barre Compacte (style macOS Spotlight)** (`compact_search_bar_only`) : affiche uniquement la barre de recherche au lancement et déploie dynamiquement les résultats dès que vous commencez à taper, sans décalage vertical.
   - **Modules (10 interrupteurs indépendants)** : activer/désactiver individuellement Applications, Fichiers indexés, Flux, Commandes système, Calculatrice, Presse-papiers, Snippets, Actions IA, Recherche Web et Fenêtres ouvertes.
   - **Index Fichiers**, **Snippets & Presse-papiers** et **Actions IA** configurables directement depuis cet onglet.
-- **Actions IA Intégrées** : corriger l'orthographe, résumer, reformuler pro ou expliquer un bloc de code directement depuis Spotlight (Ollama / Gemini / OpenAI).
+- **Actions IA & 2FA Intégrées** : corriger l'orthographe, résumer, reformuler pro ou expliquer un bloc de code directement depuis Spotlight (Ollama / Gemini / OpenAI), et consulter/copier en 1 clic vos **codes 2FA TOTP** du Coffre AES-256.
 - **Recherche de Fichiers Indexée Ultra-Rapide** (`search_indexed_files`) : Recherche sur tous vos disques durs en quelques millisecondes.
 - **Historique du Presse-Papiers Avancé** :
   - Historique complet des textes copiés.
@@ -345,7 +463,7 @@ Ce document recense **l'intégralité des fonctionnalités et technologies** imp
 
 ---
 
-## 10. Catalogue Complet des 40+ Actions Modulaires Disponibles
+## 10. Catalogue Complet des 60+ Actions Modulaires Disponibles
 
 Toutes ces actions sont utilisables dans le **Studio Graphique**, les **Flux**, le **Stream Deck Mobile** et le **Spotlight** :
 
@@ -420,10 +538,34 @@ Toutes ces actions sont utilisables dans le **Studio Graphique**, les **Flux**, 
 14. **Workspaces & Macros** :
     - `restore_workspace` : Restaure un profil de disposition de fenêtres.
     - `play_macro` : Exécute une macro de clics et frappes enregistrée.
+15. **Studio PDF Pro — 8 Nœuds Couvrant les 46 Outils Natifs** (`pdf_studio_nodes`) :
+    - `pdf_organize_ops` : Fusionner, diviser, supprimer pages, pivoter, rogner, copie propre, compresser, réparer et comparer deux PDF.
+    - `pdf_convert_to_pdf` : Convertir JPG/PNG/WebP, Word/PowerPoint/Excel, HTML/URL ou Scan WIA vers PDF.
+    - `pdf_convert_from_pdf` : Exporter un PDF vers JPG, Word (`.docx`), PowerPoint (`.pptx`), Excel (`.xlsx`), PDF/A (ISO 19005) ou Markdown (`.md`).
+    - `pdf_edit_annotate` : Filigrane, numéros de pages, tampons/annotations, édition texte/métadonnées, remplissage de formulaires AcroForm et aplatissement (Flatten).
+    - `pdf_prepress_attachments` : Imposition livret (Booklet), assemblage N-up (2/4/6/9), redimensionnement/mise à l'échelle vectorielle et gestion des pièces jointes `/EmbeddedFiles`.
+    - `pdf_security_sign` : Chiffrement AES-256 / RC4, déverrouillage, signature visuelle ou numérique `.pfx`/`.p12` (PKCS#7), censure irréversible + vérification anti-copie et nettoyage forensique (Sanitize).
+    - `pdf_ai_ocr_data` : OCR hors-ligne Windows, résumé/Q&R IA, traduction PDF, extraction texte/images/JSON structuré et export de tableaux (CSV/JSON/XLSX/MD).
+    - `pdf_batch_workflow_preset` : Traitement par lot multi-PDF, exécution de profils 1-clic et workflows PDF multi-étapes.
+16. **Suite Pro Cryptinelhack — DevTools, Matériel, Sécurité & Extras** (`cryptinel_suite`) :
+    - `devtools_transform` : Formater/minifier/diff JSON/YAML/XML/SQL, Regex, décoder JWT, Base64/URL/Hex, UUID, Hash, QR Code, Timestamp, Couleurs/WCAG et Cron.
+    - `devtools_api_saved` : Exécuter une requête sauvegardée de vos collections Client HTTP/Webhook.
+    - `windows_hosts_profile` : Activer/désactiver un profil `hosts` Windows en 1 clic ou ajouter/retirer des entrées.
+    - `windows_env_path` : Lire, définir ou supprimer une variable d'environnement ou entrée `PATH` Windows.
+    - `monitor_ddc_control` : Régler luminosité/contraste DDC/CI, changer la fréquence (Hz) ou activer le filtre lumière bleue par écran.
+    - `caffeine_awake` : Activer, prolonger ou arrêter le Mode Caféine (Anti-Veille) avec affichage dans le Notch Mac.
+    - `pro_cleaner_startup` : Scanner/nettoyer les caches lourds (Windows, navigateurs, `node_modules`, `target` Rust, Docker) et piloter les programmes au démarrage.
+    - `deep_work_session` : Démarrer/arrêter une session Deep Work / Pomodoro avec blocage des distractions.
+    - `totp_2fa_code` : Générer et copier/injecter un code 2FA TOTP depuis le Coffre AES-256.
+    - `net_traffic_firewall` : Inspecter les processus consommateurs de bande passante et bloquer/débloquer un logiciel dans le Pare-feu en 1 clic.
+    - `ai_text_action` : Appliquer une action IA (Corriger, Résumer, Reformuler pro, Expliquer code, Prompt libre) sur le texte du flux.
+    - `sentinel_file_vault` : Armer/désarmer le Mode Sentinelle ou verrouiller/consulter l'état du Coffre de Fichiers AES-256.
+    - `ghost_window_audio` : Basculer une fenêtre en Fenêtre Fantôme (opacité 5–100 %) ou piloter le Mixeur Audio WASAPI par application.
+    - `cryptinel_extras` : Déclencher un pad Soundboard, lancer un scan Wi-Fi LAN ou envoyer un fichier/texte vers Drop Cube.
 
 ---
 
-## 11. Catalogue Complet des 18 Déclencheurs Natifs (Triggers)
+## 11. Catalogue Complet des 24 Déclencheurs Natifs (Triggers)
 
 Tous ces déclencheurs fonctionnent de manière autonome en tâche de fond dans le runtime Rust :
 
@@ -445,11 +587,20 @@ Tous ces déclencheurs fonctionnent de manière autonome en tâche de fond dans 
 16. **Surveillance de Port Réseau (Port Monitor)** (`port_monitor`) : Déclenché à l'ouverture ou la fermeture d'un port TCP local ou distant.
 17. **Surveillance de Fichiers de Logs (Log Watcher)** (`log_watcher`) : Déclenché dès qu'un mot-clé d'erreur ou d'événement apparaît dans un fichier log en direct.
 18. **Nouveau Commit Git** (`git_commit`) : Déclenché dès qu'un nouveau commit est enregistré dans un dépôt local spécifié.
+19. **Trafic Réseau / App (`Ko/s`)** (`net_traffic`) : Déclenché lorsqu'un logiciel ciblé (ou le trafic global du PC) dépasse un seuil configurable en téléchargement, envoi ou cumulé.
+20. **Changement Multi-Écrans** (`display_change`) : Déclenché au branchement/débranchement d'un moniteur externe ou lors d'un changement de résolution/fréquence (Hz).
+21. **Nouveau PDF Déposé (Watch-Folder PDF)** (`pdf_folder`) : Déclenché dès qu'un nouveau fichier PDF, image ou document Office arrive dans un dossier surveillé pour enchaîner directement un flux Studio PDF.
+22. **Événement Mode Deep Work** (`deep_work`) : Déclenché au démarrage, à l'arrêt ou à la fin réussie d'une session Deep Work / Pomodoro.
+23. **Événement Mode Caféine (Awake)** (`caffeine_awake`) : Déclenché à l'activation, la désactivation ou l'expiration du Mode Caféine anti-veille.
+24. **Alerte Mode Sentinelle (Intrusion)** (`sentinel_alert`) : Déclenché immédiatement lorsqu'une intrusion est détectée par le Mode Sentinelle afin d'automatiser une riposte (alerte Telegram/Discord, verrouillage, capture).
 
 ---
 
-## 12. Sécurité, Verrouillage, Licences & Mises à Jour Silencieuses
+## 12. Design Pro, Sécurité, Verrouillage, Licences & Mises à Jour Silencieuses
 
+- **Identité Visuelle Professionnelle (`v0.5.4`)** :
+  - **Interface Bureau Cryptinel Studio** : Surfaces mates Obsidienne + **Rouge Signature Cryptinel Studio (`#e5484d`)**, zéro dégradé, zéro emoji, zéro vert néon, navigation latérale épurée (sans tags superflus sur les onglets, seul *Spotlight* conserve son raccourci clavier) et thèmes Windows 11 sobres (Sombre / Clair) disponibles dans `SettingsView`.
+  - **Interface Remote Mobile (PWA)** : Thème dédié **Bleu Cobalt Pro (`#3b82f6` / `#2563eb`)** optimisé tactile et plein écran.
 - **Verrouillage de l'Application (App Lock)** :
   - Protection de l'application par mot de passe sécurisé (`set_app_lock_password`).
   - Verrouillage automatique programmable après X minutes d'inactivité (`set_app_lock_auto_minutes`).
