@@ -15,7 +15,7 @@ Ce document recense **l'intégralité des fonctionnalités et technologies** imp
 7. [Réseau, P2P & Sécurité Avancée (Connexion Multi-PC & Appels WebRTC, Trafic par App, 2FA TOTP, Deep Work, Scanner Wi-Fi & Pare-feu Apps)](#7-réseau-p2p--sécurité-avancée-connexion-multi-pc--appels-webrtc-trafic-par-app-2fa-totp-deep-work-scanner-wi-fi--pare-feu-apps)
 8. [Suite Pro, DevTools, Client SQL & Administration (Raccourcis Texte & Formulaires, Boîte Dev/Bases/Morse & API, Client SQL Live, Hosts/Env, Workspaces, Macros, Coffres AES-256, Sentinelle, Win+L, IA, Git Local & Raccourcis)](#8-suite-pro-devtools-client-sql--administration-raccourcis-texte--formulaires-boîte-devbasesmorse--api-client-sql-live-hostsenv-workspaces-macros-coffres-aes-256-sentinelle-winl-ia-git-local--raccourcis)
 9. [Spotlight, Onglet Réglages Dédié & Actions IA (Raycast-like)](#9-spotlight-onglet-réglages-dédié--actions-ia-raycast-like)
-10. [Catalogue Complet des 60+ Actions Modulaires Disponibles](#10-catalogue-complet-des-60-actions-modulaires-disponibles)
+10. [Catalogue Complet des 60+ Actions Modulaires Disponibles](#10-catalogue-complet-des-97-actions-modulaires-disponibles)
 11. [Catalogue Complet des 24 Déclencheurs Natifs (Triggers)](#11-catalogue-complet-des-24-déclencheurs-natifs-triggers)
 12. [Design Pro, Sécurité, Verrouillage, Licences & Mises à Jour Silencieuses](#12-design-pro-sécurité-verrouillage-licences--mises-à-jour-silencieuses)
 
